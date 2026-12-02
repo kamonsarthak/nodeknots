@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Checkpoint loop",
+    "description": "Create the five commands and verify ordered checks, shell exit status, saved output and session resumption in a real project.",
+    "test": "node --test test/workflow.test.js",
+    "tiedAt": "2026-12-02T20:29:44.508Z",
+    "exitCode": 0,
+    "output": "✔ failed checks block later work, then a passing retry saves actual proof across sessions (815.006002ms)\n✔ shell operators work and final unterminated output is stored exactly (195.608425ms)\n✔ invalid commands, duplicate names and incomplete definitions leave state alone (507.522649ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1612.864529\n"
+  },
+  {
+    "name": "Agent instructions and durable state",
+    "description": "Make init install the pre-code rule, preserve existing instructions and proof, reject malformed state, and serialize concurrent writers.",
+    "test": "node --test test/state.test.js",
+    "tiedAt": "2026-12-02T20:30:55.433Z",
+    "exitCode": 0,
+    "output": "✔ init preserves project instructions, the plan and completed proof on subsequent runs (272.358641ms)\n✔ init and other writers refuse to guess at damaged or missing state (695.089525ms)\n✔ corrupt definitions and proofs belonging to a later knot are rejected (295.418428ms)\n✔ overlapping checks execute once, competing writers fail cleanly and readers still work (448.571086ms)\n✔ a signaled shell produces no proof and releases the project lock (224.021295ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 2034.546053\n"
+  },
+  {
+    "name": "Installable npm CLI",
+    "description": "Package nodeknots 0.1.0 with its knot executable, usage guide and CLI tests. Exercise the packed artifact after an offline npm install.",
+    "test": "npm test",
+    "tiedAt": "2026-12-02T20:32:11.052Z",
+    "exitCode": 0,
+    "output": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n\n> nodeknots@0.1.0 test\n> node --test test/workflow.test.js test/state.test.js test/package.test.js\n\n✔ the offline npm tarball installs a working knot binary in a clean prefix (878.398975ms)\n✔ init preserves project instructions, the plan and completed proof on subsequent runs (313.241596ms)\n✔ init and other writers refuse to guess at damaged or missing state (602.950907ms)\n✔ corrupt definitions and proofs belonging to a later knot are rejected (319.141906ms)\n✔ overlapping checks execute once, competing writers fail cleanly and readers still work (386.89381ms)\n✔ a signaled shell produces no proof and releases the project lock (189.276961ms)\n✔ failed checks block later work, then a passing retry saves actual proof across sessions (1066.015581ms)\n✔ shell operators work and final unterminated output is stored exactly (214.183192ms)\n✔ invalid commands, duplicate names and incomplete definitions leave state alone (530.437625ms)\nℹ tests 9\nℹ suites 0\nℹ pass 9\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1918.55242\n"
+  },
+  {
+    "name": "Agent onboarding",
+    "description": "Explain why agents use knots and make the packaged README discoverable from the initialized project.",
+    "test": "npm test",
+    "tiedAt": "2026-12-02T20:39:19.700Z",
+    "exitCode": 0,
+    "output": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n\n> nodeknots@0.1.0 test\n> node --test test/workflow.test.js test/state.test.js test/package.test.js\n\n✔ the offline npm tarball installs a working knot binary in a clean prefix (986.722235ms)\n✔ init preserves project instructions, the plan and completed proof on subsequent runs (271.012971ms)\n✔ init and other writers refuse to guess at damaged or missing state (604.614027ms)\n✔ corrupt definitions and proofs belonging to a later knot are rejected (320.53136ms)\n✔ overlapping checks execute once, competing writers fail cleanly and readers still work (378.262941ms)\n✔ a signaled shell produces no proof and releases the project lock (182.589331ms)\n✔ failed checks block later work, then a passing retry saves actual proof across sessions (1126.762514ms)\n✔ shell operators work and final unterminated output is stored exactly (223.867286ms)\n✔ invalid commands, duplicate names and incomplete definitions leave state alone (529.981236ms)\nℹ tests 9\nℹ suites 0\nℹ pass 9\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 2001.339355\n"
+  },
+  {
+    "name": "Release metadata and limits",
+    "description": "Ship the author, repository, MIT license, and clear enforcement and compatibility caveats.",
+    "test": "npm test",
+    "tiedAt": "2026-12-02T21:05:08.622Z",
+    "exitCode": 0,
+    "output": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n\n> nodeknots@0.1.0 test\n> node --test test/workflow.test.js test/state.test.js test/package.test.js\n\n✔ the offline npm tarball installs a working knot binary in a clean prefix (1025.88586ms)\n✔ init preserves project instructions, the plan and completed proof on subsequent runs (292.223812ms)\n✔ init and other writers refuse to guess at damaged or missing state (665.077586ms)\n✔ corrupt definitions and proofs belonging to a later knot are rejected (323.621097ms)\n✔ overlapping checks execute once, competing writers fail cleanly and readers still work (379.43848ms)\n✔ a signaled shell produces no proof and releases the project lock (191.39208ms)\n✔ failed checks block later work, then a passing retry saves actual proof across sessions (1045.713502ms)\n✔ shell operators work and final unterminated output is stored exactly (229.488601ms)\n✔ invalid commands, duplicate names and incomplete definitions leave state alone (521.396351ms)\nℹ tests 9\nℹ suites 0\nℹ pass 9\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1960.067946\n"
+  }
+]

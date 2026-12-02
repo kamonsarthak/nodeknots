@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Checkpoint loop",
+    "description": "Create the five commands and verify ordered checks, shell exit status, saved output and session resumption in a real project.",
+    "test": "node --test test/workflow.test.js"
+  },
+  {
+    "name": "Agent instructions and durable state",
+    "description": "Make init install the pre-code rule, preserve existing instructions and proof, reject malformed state, and serialize concurrent writers.",
+    "test": "node --test test/state.test.js"
+  },
+  {
+    "name": "Installable npm CLI",
+    "description": "Package nodeknots 0.1.0 with its knot executable, usage guide and CLI tests. Exercise the packed artifact after an offline npm install.",
+    "test": "npm test"
+  },
+  {
+    "name": "Agent onboarding",
+    "description": "Explain why agents use knots and make the packaged README discoverable from the initialized project.",
+    "test": "npm test"
+  },
+  {
+    "name": "Release metadata and limits",
+    "description": "Ship the author, repository, MIT license, and clear enforcement and compatibility caveats.",
+    "test": "npm test"
+  }
+]

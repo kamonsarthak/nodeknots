@@ -1,0 +1,29 @@
+{
+  "name": "nodeknots",
+  "version": "0.1.0",
+  "description": "Ordered checkpoints and test proof for AI coding sessions.",
+  "bin": {
+    "knot": "./bin/knot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/workflow.test.js test/state.test.js test/package.test.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "support/",
+    "test/",
+    "AGENTS.md",
+    "knots.json",
+    "knot-log.json"
+  ],
+  "author": "kamonsarthak",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kamonsarthak/nodeknots.git"
+  }
+}
