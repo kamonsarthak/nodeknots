@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Ordered checkpoints and test proof for AI coding sessions.",
   "bin": {
-    "knot": "./bin/knot.js"
+    "knot": "bin/knot.js"
   },
   "engines": {
     "node": ">=20"
